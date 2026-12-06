@@ -113,7 +113,8 @@ body{
 </main>
 
 <script>
-const STORE_URL = 'https://www.rustore.ru/catalog/app/ru.aquahabit.tracker?utm_source=vc&utm_medium=article&utm_campaign=norma_calc';const KEYS = ['gender','age','weight','act','goal'];
+const STORE_URL = 'https://www.rustore.ru/catalog/app/ru.aquahabit.tracker?utm_source=vc&utm_medium=article&utm_campaign=norma_calc';
+const KEYS = ['gender','age','weight','act','goal'];
 const QS = [
   {t:'Укажите ваш пол', o:[
     {e:'👨', l:'Мужской', v:'m'},
@@ -230,7 +231,6 @@ function showResult(){
       '<div class="metric kcal"><div class="num" id="numKcal">0</div><div class="cap">калорий в день</div></div>' +
     '</div>' +
     '<div class="chip-row fade"><span class="chip">' + CHIPS[a.goal] + '</span></div>' +
-    '<p class="r-note fade">Расчёт по формуле Миффлина — Сан Жеора по средним параметрам. «Моя норма» учтёт ваши точные данные, пересчитает норму по факту и напомнит выпить воду.</p>' +
     '<a class="btn btn-primary fade" href="' + STORE_URL + '" target="_blank" rel="noopener">Вести учёт в приложении</a>' +
     '<span class="btn-sub">Бесплатно · Android · RuStore</span>' +
     '<button class="btn btn-ghost fade" id="again">Пройти ещё раз</button>';
